@@ -147,6 +147,7 @@ Imported domain: `knowledge-work/` — see hub `knowledge-work/SKILL.md`.
 - `ai-agent-systems/subagent-driven-development`
 - `ai-agent-systems/agent-tool-contracts`
 - `ai-agent-systems/context-window-management`
+- `ai-agent-systems/healthvietnam-clinical-mcp`
 - `ai-agent-systems/mcp-builder`
 - `ai-agent-systems/ontoly-software-graph`
 - `ai-agent-systems/xquik-x-data-workflows`

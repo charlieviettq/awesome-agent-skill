@@ -6,6 +6,7 @@ All notable changes to this repository are documented here.
 
 ### Added
 
+- `ai-agent-systems/healthvietnam-clinical-mcp` - Connect agents to the zero-auth HealthVietnam Streamable HTTP MCP server (`https://healthvietnam.com/mcp`) with WHO Asia-Pacific clinical thresholds, CKD-EPI 2021/ADAG/FIB-4/HOMA-IR equations, and strict Zero-PHI discipline.
 - `writing-docs/ppt-master` - import the full MIT-licensed `ppt-master` skill runtime from [charlieviettq/ppt-master](https://github.com/charlieviettq/ppt-master) for editable PPTX generation, SVG pipelines, templates, workflows, and narration/enhancement tooling.
 - `ppt-master` bundle - dedicated bundle for the imported PPT Master skill package.
 - `writing-docs` bundle - domain bundle for document, presentation, spreadsheet, PDF, prose, and symbolic math skills.
