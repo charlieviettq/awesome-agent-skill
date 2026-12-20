@@ -23,6 +23,11 @@
       "source_name": "dispatching-parallel-agents"
     },
     {
+      "cursor_path": "ai-agent-systems/healthvietnam-clinical-mcp",
+      "claude_name": "healthvietnam-clinical-mcp",
+      "source_name": "healthvietnam-clinical-mcp"
+    },
+    {
       "cursor_path": "ai-agent-systems/mcp-builder",
       "claude_name": "mcp-builder",
       "source_name": "mcp-builder"
